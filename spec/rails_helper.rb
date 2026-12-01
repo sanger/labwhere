@@ -97,6 +97,8 @@ RSpec.configure do |config|
     options = Selenium::WebDriver::Chrome::Options.new
     options.add_argument('--headless=new')
     options.add_argument('--disable-gpu')
+    # CI's Chrome for Testing has no AppArmor profile, so its sandbox can't start
+    options.add_argument('--no-sandbox')
     options.add_argument('--window-size=1280,800')
     options.add_argument('--disable-search-engine-choice-screen')
     Capybara::Selenium::Driver.new(
