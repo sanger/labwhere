@@ -1,3 +1,7 @@
+# The generator to use. rails-erd 2+ defaults to mermaid, which ignores filetype and writes a .mmd
+# file. Graphviz requires the ruby-graphviz gem and a local Graphviz installation.
+generator: graphviz
+
 # The file type of the generated diagram. PDF output is strongly recommended, other formats may render
 # significantly worse. The available formats depend on your installation of Graphviz. If you set the
 #file type to dot, raw Graphviz instructions are saved in dot format. This does not require Graphviz
