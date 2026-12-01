@@ -159,12 +159,15 @@ GEM
       faraday-net_http (>= 2.0, < 3.5)
       json
       logger
-    faraday-gzip (2.0.1)
-      faraday (>= 1.0)
+    faraday-gzip (3.2.0)
+      faraday (>= 2.0, < 3)
       zlib (~> 3.0)
     faraday-net_http (3.4.4)
       net-http (~> 0.5)
     ffi (1.17.4)
+    ffi (1.17.4-aarch64-linux-gnu)
+    ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
     globalid (1.4.0)
       activesupport (>= 6.1)
     i18n (1.15.2)
@@ -188,12 +191,12 @@ GEM
     jquery-ui-rails (8.0.1)
       railties (>= 3.2.16)
     json (3.2.0)
-    json_api_client (1.23.0)
+    json_api_client (1.25.0)
       activemodel (>= 6.0.0)
       activesupport (>= 6.0.0)
       addressable (~> 2.2)
       faraday (>= 1.10, < 3.0)
-      faraday-gzip (>= 1.0, < 3.0)
+      faraday-gzip (>= 1.0, < 4.0)
       rack (>= 0.2)
     jsonapi-renderer (0.2.2)
     language_server-protocol (3.17.0.6)
@@ -216,7 +219,6 @@ GEM
     matrix (0.4.2)
     method_source (1.1.0)
     mini_mime (1.1.5)
-    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -237,8 +239,11 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.7.5)
-    nokogiri (1.19.7)
-      mini_portile2 (~> 2.8.2)
+    nokogiri (1.19.7-aarch64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.7-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     openssl (4.0.2)
     ostruct (0.6.3)
@@ -250,6 +255,9 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (2.1.0)
+    prism (2.1.0-aarch64-linux-gnu)
+    prism (2.1.0-arm64-darwin)
+    prism (2.1.0-x86_64-linux-gnu)
     pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -458,7 +466,9 @@ GEM
     zlib (3.2.3)
 
 PLATFORMS
-  ruby
+  aarch64-linux
+  arm64-darwin
+  x86_64-linux
 
 DEPENDENCIES
   active_model_serializers
@@ -511,4 +521,4 @@ DEPENDENCIES
   with_model
 
 BUNDLED WITH
-   2.5.23
+   2.7.2
