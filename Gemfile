@@ -29,6 +29,7 @@ gem 'rack-cors'
 group :development do
   gem 'listen'
   gem 'rails-erd'
+  gem 'ruby-graphviz' # rails-erd 2+ needs this for Graphviz output (see .erdconfig)
   gem 'web-console' # Access an IRB console on exception pages or by using <%= console %> in views
 end
 
