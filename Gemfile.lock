@@ -159,8 +159,8 @@ GEM
       faraday-net_http (>= 2.0, < 3.5)
       json
       logger
-    faraday-gzip (2.0.1)
-      faraday (>= 1.0)
+    faraday-gzip (3.2.0)
+      faraday (>= 2.0, < 3)
       zlib (~> 3.0)
     faraday-net_http (3.4.4)
       net-http (~> 0.5)
@@ -188,12 +188,12 @@ GEM
     jquery-ui-rails (8.0.1)
       railties (>= 3.2.16)
     json (3.2.0)
-    json_api_client (1.23.0)
+    json_api_client (1.25.0)
       activemodel (>= 6.0.0)
       activesupport (>= 6.0.0)
       addressable (~> 2.2)
       faraday (>= 1.10, < 3.0)
-      faraday-gzip (>= 1.0, < 3.0)
+      faraday-gzip (>= 1.0, < 4.0)
       rack (>= 0.2)
     jsonapi-renderer (0.2.2)
     language_server-protocol (3.17.0.6)
@@ -511,4 +511,4 @@ DEPENDENCIES
   with_model
 
 BUNDLED WITH
-   2.5.23
+   2.7.2
