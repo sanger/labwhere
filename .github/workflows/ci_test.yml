@@ -32,6 +32,15 @@ jobs:
     - name: Setup Ruby
       uses: sanger/.github/.github/actions/setup/ruby@master
 
+    # Pinned to 156: Chrome 158 breaks Capybara 3.40.0's session reset
+    # https://github.com/teamcapybara/capybara/issues/2865
+    - name: Setup stable Chrome
+      uses: sanger/.github/.github/actions/tests/setup-chrome@master
+      with:
+        chrome-version: 156
+        install-chromedriver: true
+        install-dependencies: true
+
     - name: Set up environment
       env:
         DBPORT: ${{ job.services.mysql.ports[3306] }}
