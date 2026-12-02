@@ -15,6 +15,7 @@ plugins:
   - rubocop-factory_bot
   - rubocop-performance
   - rubocop-rails
+  - rubocop-rspec
   - rubocop-rspec_rails
 
 AllCops:
@@ -64,6 +65,11 @@ Style/CaseEquality:
 Style/OneClassPerFile:
   Exclude:
     - 'spec/**/*'
+
+# The rubocop-rspec plugin is loaded because rubocop-rspec_rails depends on it.
+# Its RSpec cops have never run here and report 1700+ offenses, so keep them off.
+RSpec:
+  Enabled: false
 
 # Causes a lot of Rubocop errors
 RSpecRails/InferredSpecType:
