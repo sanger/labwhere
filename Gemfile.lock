@@ -222,8 +222,7 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    mocha (3.1.0)
-      ruby2_keywords (>= 0.0.5)
+    mocha (4.0.0)
     msgpack (1.8.8)
     mysql2 (0.5.7)
       bigdecimal
@@ -393,7 +392,6 @@ GEM
     ruby-graphviz (1.2.5)
       rexml
     ruby-progressbar (1.13.0)
-    ruby2_keywords (0.0.5)
     rubyzip (3.9.0)
     sass-rails (6.0.0)
       sassc-rails (~> 2.1, >= 2.1.1)
